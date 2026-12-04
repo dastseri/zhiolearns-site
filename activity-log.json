@@ -2,6 +2,13 @@
   "about": "ZhioLearns site activity log — who did what, and when. Newest first. Shown in admin.html under «لاگ فعالیت / Activity Log». Agent-side changes are appended with tools/log_activity.py (see LOGGING.md).",
   "entries": [
     {
+      "action": "افزودن مقاله و انتشار (Track 3)",
+      "actor": "Muse — برنامه روزانه",
+      "created_at": "2026-12-04T07:05:00-05:00",
+      "detail": "مقالهٔ والدین «Leave a Letter Where They'll Bump Into It» و پیوند چاپی رایگان «Letter Hunt F–J» به سایت اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب شمارهٔ ۲ Alphabet Adventure Explore رفت. commit e4253a2 · ثبت در لاگ: ۴ دسامبر ۲۰۲۶",
+      "target": "for-parents-bump-into-a-letter.html · index.html"
+    },
+    {
       "action": "افزودن چاپی + انتشار (Track 3)",
       "actor": "Muse — برنامه روزانه",
       "created_at": "2026-12-03T07:05:00-05:00",
