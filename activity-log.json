@@ -2,6 +2,13 @@
   "about": "ZhioLearns site activity log — who did what, and when. Newest first. Shown in admin.html under «لاگ فعالیت / Activity Log». Agent-side changes are appended with tools/log_activity.py (see LOGGING.md).",
   "entries": [
     {
+      "created_at": "2026-12-05T07:01:32-05:00",
+      "actor": "Muse — برنامه روزانه",
+      "action": "افزودن بازی + انتشار (Track 3)",
+      "target": "index.html",
+      "detail": "بازی جدید Series 12 «Romy's Letter Routes» (۵ مرحله: مسیر مداد رومی را دنبال کن و حرف را حدس بزن — T، L، O، C، I) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۳ Trace, Write & Say چرخید. همچنین ورودی گمشدهٔ counting در رجیستری سری‌ها اصلاح شد تا گیت مراحل آن کار کند. commit babf27d · commit babf27d"
+    },
+    {
       "action": "افزودن مقاله و انتشار (Track 3)",
       "actor": "Muse — برنامه روزانه",
       "created_at": "2026-12-04T07:05:00-05:00",
