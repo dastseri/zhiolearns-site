@@ -2,6 +2,13 @@
   "about": "ZhioLearns site activity log — who did what, and when. Newest first. Shown in admin.html under «لاگ فعالیت / Activity Log». Agent-side changes are appended with tools/log_activity.py (see LOGGING.md).",
   "entries": [
     {
+      "created_at": "2026-12-10T07:00:00-05:00",
+      "actor": "Muse — برنامه روزانه",
+      "action": "افزودن چاپی جدید + انتشار (Track 3)",
+      "target": "printables/feelings-weather-with-romy.pdf · index.html",
+      "detail": "چاپی رایگان جدید «Romy's Feelings Weather & Calm Plan» (دو صفحه، آب‌وهوای احساسات) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۸ Romy and the Forest of Feelings چرخید (dp/B0F999P3M7)."
+    },
+    {
       "created_at": "2026-12-09T07:00:00-05:00",
       "actor": "Muse — برنامه روزانه",
       "action": "افزودن مقاله والدین + انتشار (Track 3)",
