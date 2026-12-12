@@ -1,314 +1,321 @@
 {
-  "about": "ZhioLearns site activity log — who did what, and when. Newest first. Shown in admin.html under «لاگ فعالیت / Activity Log». Agent-side changes are appended with tools/log_activity.py (see LOGGING.md).",
-  "entries": [
-    {
-      "created_at": "2026-12-11T07:02:25-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-wrong-colours.html",
-      "detail": "مقالهٔ والدین «Purple Grass Is Fine» و لینک چاپی رایگان «Calm Colouring» منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۹ Romy's Mandala Magic چرخید. commit a85b956 · commit a85b956"
-    },
-    {
-      "created_at": "2026-12-10T07:00:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی جدید + انتشار (Track 3)",
-      "target": "printables/feelings-weather-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان جدید «Romy's Feelings Weather & Calm Plan» (دو صفحه، آب‌وهوای احساسات) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۸ Romy and the Forest of Feelings چرخید (dp/B0F999P3M7)."
-    },
-    {
-      "created_at": "2026-12-09T07:00:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله والدین + انتشار (Track 3)",
-      "target": "for-parents-hand-over-counting.html · index.html",
-      "detail": "مقاله والدین جدید «You Count, I ll Point» اضافه و منتشر شد؛ چاپی Count & Point 1-5 لینک شد و اسپات‌لایت فروشگاه به کتاب #۷ Romy s Number Adventure چرخید. commit de7b9cb"
-    },
-    {
-      "created_at": "2026-12-08T07:00:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی جدید + انتشار (Track 3)",
-      "target": "printables/count-down-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان جدید «Romy's Count Down 10–1» (شمارش معکوس ۱۰ تا ۱، دو صفحه) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۶ Romy's Big Number Adventure چرخید (dp/B0FC6F4JBJ). commit a2d0c22"
-    },
-    {
-      "created_at": "2026-12-07T07:00:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-write-it-up-high.html · index.html",
-      "detail": "مقالهٔ والدین «Write It Up High: Why a Wall or a Window Makes Little Hands Stronger» (نوشتن روی سطح عمودی؛ مچ و بازو) و پیوند چاپی رایگان «Trace & Write U–Z» اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۵ Romy's Alphabet Writing Practice چرخید. commit d7bd0dd"
-    },
-    {
-      "created_at": "2026-12-06T07:00:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "تازه‌سازی اسپات‌لایت + انتشار (Track 3)",
-      "target": "index.html",
-      "detail": "اسپات‌لایت فروشگاه به کتاب #۴ Romy's Alphabet – Everyday Edition چرخید (قانون یکشنبه: ساخت جدید نیست)؛ سایت زنده بررسی شد. commit 620e74a"
-    },
-    {
-      "created_at": "2026-12-05T07:01:32-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن بازی + انتشار (Track 3)",
-      "target": "index.html",
-      "detail": "بازی جدید Series 12 «Romy's Letter Routes» (۵ مرحله: مسیر مداد رومی را دنبال کن و حرف را حدس بزن — T، L، O، C، I) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۳ Trace, Write & Say چرخید. همچنین ورودی گمشدهٔ counting در رجیستری سری‌ها اصلاح شد تا گیت مراحل آن کار کند. commit babf27d · commit babf27d"
-    },
-    {
-      "action": "افزودن مقاله و انتشار (Track 3)",
-      "actor": "Muse — برنامه روزانه",
-      "created_at": "2026-12-04T07:05:00-05:00",
-      "detail": "مقالهٔ والدین «Leave a Letter Where They'll Bump Into It» و پیوند چاپی رایگان «Letter Hunt F–J» به سایت اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب شمارهٔ ۲ Alphabet Adventure Explore رفت. commit e4253a2 · ثبت در لاگ: ۴ دسامبر ۲۰۲۶",
-      "target": "for-parents-bump-into-a-letter.html · index.html"
-    },
-    {
-      "action": "افزودن چاپی + انتشار (Track 3)",
-      "actor": "Muse — برنامه روزانه",
-      "created_at": "2026-12-03T07:05:00-05:00",
-      "detail": "چاپی رایگان «Romy's Letter Hunt K–O» به سایت اضافه و منتشر شد؛ اسپات‌لایت فروشگاه روی کتاب شماره ۱ Romy's Alphabet: A Fun and Colorful ABC رفت. commit 654dcea",
-      "target": "index.html · printables/letter-hunt-ko-with-romy.pdf"
-    },
-    {
-      "created_at": "2026-12-02T07:00:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-after-the-last-page.html · index.html",
-      "detail": "مقالهٔ والدین جدید «After the Last Page: Two Quiet Minutes of Talking in the Dark» (دو دقیقه گفت‌وگو در تاریکی بعد از آخرین صفحه — بازگوکردن داستان) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۱۱ Romy's Bedtime Stories چرخید و کارت چاپی به «Ten-Night Story Tracker» به‌روز شد. · commit 473a11e"
-    },
-    {
-      "created_at": "2026-12-01T07:00:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی + انتشار (Track 3)",
-      "target": "printables/big-little-shapes-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان جدید «Romy's Big & Little Shapes» (شکل‌های بزرگ و کوچک: رنگ‌آمیزی بزرگ‌ها قرمز و کوچک‌ها آبی + وصل‌کردن هر شکل به همزادش) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۱۰ Romy's Shape & Color Adventure چرخید و کارت چاپی و لینک گوشهٔ والدین به چاپی جدید به‌روز شد. · commit 03cb456"
-    },
-    {
-      "created_at": "2026-11-30T07:02:29-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار",
-      "target": "for-parents-colour-beside-them.html",
-      "detail": "مقالهٔ جدید والدین «Colour Your Own Page: Sit Beside Them and Say Almost Nothing» + اسپات‌لایت کتاب #۹ Romy's Mandala Magic و پرینتیبل Breathe & Colour — برنامهٔ روزانه ۲۰۲۶-۱۱-۳۰ · commit 186dd90"
-    },
-    {
-      "created_at": "2026-11-29T07:01:20-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "به‌روزرسانی اسپات‌لایت + انتشار (Track 3)",
-      "target": "index.html",
-      "detail": "یکشنبه: بدون ساخت جدید؛ سایت بررسی شد (۲۰۰) و اسپات‌لایت فروشگاه به کتاب #8 Romy and the Forest of Feelings چرخید (جلد خود کتاب + لینک تأییدشده dp/B0F999P3M7) · commit 985f642"
-    },
-    {
-      "created_at": "2026-11-28T07:00:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن بازی + انتشار (Track 3)",
-      "target": "index.html",
-      "detail": "بازی جدید Series 11 «Romy's Counting Steps» (۵ مرحله: لمس کن و بشمار — ۳ توت‌فرنگی، ۵ ستاره، ۴ سیب، ۶ گل، ۷ بلوبری) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #7 Romy's Number Adventure چرخید (لینک صفحهٔ نویسنده، بدون ASIN تأییدشده)."
-    },
-    {
-      "created_at": "2026-11-27T07:01:54-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله و انتشار (Track 3)",
-      "target": "for-parents-guess-then-count.html · index.html",
-      "detail": "مقالهٔ والدین «Guess First, Then Count» اضافه شد؛ اسپات‌لایت فروشگاه به کتاب #۶ Big Number Adventure چرخید و پرینتیبل Count & Circle 1–10 برجسته شد · commit c1adbd3"
-    },
-    {
-      "created_at": "2026-11-26T07:05:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی + انتشار (Track 3)",
-      "target": "printables/little-letters-fj-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان جدید «Romy's Little Letters f–j — Trace & Say» (ادامه‌ی a تا e؛ حروف کوچک f تا j با نقطه‌ی شروع طلایی و گفتن صدا هنگام ردگیری) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #5 Alphabet Writing Practice چرخید و کارت چاپی و لینک گوشه‌ی والدین به چاپی جدید به‌روز شد."
-    },
-    {
-      "created_at": "2026-11-25T07:00:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-kitchen-labels.html · index.html",
-      "detail": "مقالهٔ والدین «Touch It First, Then Find It in the Book» (اول در زندگی واقعی لمسش کن، بعد در کتاب پیدایش کن؛ پیاده‌روی برچسب‌های آشپزخانه) اضافه و منتشر شد؛ کارت چاپی به «Trace & Write P–T — Everyday Words» و اسپات‌لایت فروشگاه به کتاب #4 Romy's Alphabet – Everyday Edition چرخید."
-    },
-    {
-      "created_at": "2026-11-24T07:05:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی + انتشار (Track 3)",
-      "target": "printables/little-letters-ae-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان جدید «Romy's Little Letters a–e — Trace & Say» (حروف کوچک a تا e؛ ردگیری از نقطه طلایی و گفتن صدا هنگام حرکت مداد) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #3 Trace, Write & Say چرخید و کارت چاپی و لینک گوشه والدین به چاپی جدید به‌روز شد."
-    },
-    {
-      "created_at": "2026-11-23T07:02:44-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-teach-me-the-letter.html · index.html",
-      "detail": "مقالهٔ والدین «Teach Me the Letter» (بچه‌ها وقتی خودشان توضیح می‌دهند بهتر یاد می‌گیرند) اضافه و منتشر شد؛ کارت چاپی به «Letter Hunt F–J» و اسپات‌لایت فروشگاه به کتاب #2 Romy's Alphabet Adventure: Let's Explore the World of Letters چرخید. · commit af4d68f"
-    },
-    {
-      "action": "چرخش اسپات‌لایت کتاب (Track 3 — یکشنبه)",
-      "actor": "Muse — برنامه روزانه",
-      "created_at": "2026-11-22T07:00:00-05:00",
-      "detail": "اسپات‌لایت امروز به کتاب شمارهٔ ۱ چرخید: Romy's Alphabet: A Fun and Colorful ABC (شروع دوبارهٔ چرخهٔ ۱۱ کتاب)؛ هر دو کارت Book Spotlight به‌روز شد، لینک صفحهٔ نویسندهٔ آمازون (بدون ASIN تأییدشده برای این عنوان).",
-      "target": "index.html · Book Spotlight"
-    },
-    {
-      "created_at": "2026-11-21T07:00:16-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "ثبت لاگ",
-      "target": "activity-log.json",
-      "detail": "ثبت فعالیت بازی Bedtime Stars · commit 0521b1c · commit 0521b1c"
-    },
-    {
-      "created_at": "2026-11-21T07:00:15-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن بازی + انتشار (Track 3)",
-      "target": "index.html",
-      "detail": "بازی جدید Series 10 «Romy's Bedtime Stars» (۵ مرحله: انتخاب‌های آرام قبل از خواب) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #11 Romy's Bedtime Stories چرخید (لینک تأییدشده dp/B0HQ31NB71)."
-    },
-    {
-      "created_at": "2026-11-20T07:02:00-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-red-and-round.html · index.html",
-      "detail": "مقاله والدین «Red and Round: Why Two Little Words Are Better Than One» (دو کلمه با هم: رنگ + شکل؛ توصیف‌کردن به‌جای فقط نام‌بردن) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #10 Romy's Shape & Color Adventure چرخید (لینک صفحه نویسنده) و کارت چاپی به Shape & Colour Hunt و کارت گوشه والدین به مقاله جدید به‌روز شد. · commit f669f17"
-    },
-    {
-      "created_at": "2026-11-19T07:04:20-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی + انتشار (Track 3)",
-      "target": "printables/breathe-colour-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان جدید «Romy's Breathe & Colour Mandala» (یک شکل، یک نفس آرام؛ صفحه دوم برای نوبتی رنگ‌کردن و پاس‌دادن صفحه) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #9 Romy's Mandala Magic چرخید (لینک صفحه نویسنده) و کارت چاپی برجسته + لینک گوشه والدین به چاپی جدید به‌روز شد. · commit b75cb3d · commit b75cb3d"
-    },
-    {
-      "created_at": "2026-11-18T07:03:14-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-say-what-you-see.html · index.html",
-      "detail": "مقاله والدین «Say What You See: Name the Feeling Before You Fix It» (روایت‌کردن احساس به‌جای پرسیدن «چی شده؟»؛ اول نام ببر، بعد درستش کن) اضافه و منتشر شد؛ به چاپی رایگان «Romy's Feelings Check-In & Calm Breathing» لینک شد؛ اسپات‌لایت فروشگاه به کتاب #8 Romy and the Forest of Feelings چرخید (لینک تأییدشده dp/B0F999P3M7) و کارت چاپی برجسته به Feelings Check-In به‌روز شد. · commit 7731a72"
-    },
-    {
-      "created_at": "2026-11-17T07:05:34-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی + انتشار (Track 3)",
-      "target": "printables/count-circle-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان جدید «Romy's Count & Circle 1–10» (دو صفحه: شمارش و دایره‌کشیدن دور عدد درست، ۱ تا ۵ و ۶ تا ۱۰) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #7 Romy's Number Adventure چرخید (لینک صفحه نویسنده، بدون ASIN تأییدشده) و کارت چاپی برجسته به Count & Circle به‌روز شد. · commit 6a8eb9c"
-    },
-    {
-      "created_at": "2026-11-16T07:03:59-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-see-it-in-a-flash.html · index.html",
-      "detail": "مقاله والدین «See It in a Flash» (بازی پنج‌ثانیه‌ای دیدن گروه کوچک بدون شمردن؛ سابیتایزینگ) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #6 Romy's Big Number Adventure چرخید (لینک تأییدشده dp/B0FC6F4JBJ) و کارت چاپی به Count & Trace 6–10 به‌روز شد. · commit 5a325e9"
-    },
-    {
-      "created_at": "2026-11-15T07:01:46-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "چرخش اسپات‌لایت + انتشار (Track 3)",
-      "target": "index.html (#shop)",
-      "detail": "یکشنبه: بدون ساخت جدید؛ سایت بررسی و زنده تأیید شد، اسپات‌لایت فروشگاه به کتاب #5 Romy's Alphabet Writing Practice چرخید (لینک صفحه نویسنده). پک پینترست هفته آماده شد (۲ پین) — انتشار پین‌ها همچنان در انتظار لاگین یک‌باره پینترست ژاله است. · commit 3f16567"
-    },
-    {
-      "created_at": "2026-11-14T07:03:55-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن بازی + انتشار (Track 3)",
-      "target": "index.html (#everyday)",
-      "detail": "بازی جدید Series 9 «Romy's Everyday Words» (۵ مرحله؛ نام‌بردن واژه‌های روزمره apple/door/tree/sun/rain بر اساس سرنخ) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #4 Romy's Alphabet – Everyday Edition چرخید (لینک صفحه نویسنده). · commit ec8ecee"
-    },
-    {
-      "created_at": "2026-11-13T07:04:05-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-write-it-on-my-back.html · index.html",
-      "detail": "مقاله والدین «Write It on My Back» (بازی نوشتن روی کمر؛ آموزش شکل حروف بدون مداد) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #3 Romy's Alphabet Adventure: Trace, Write & Say چرخید (لینک صفحه نویسنده) و کارت چاپی به Trace & Write F–J به‌روز شد. · commit f61a446"
-    },
-    {
-      "created_at": "2026-11-12T07:03:24-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی جدید + انتشار (Track 3)",
-      "target": "printables/letter-hunt-fj-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان «Romy's Letter Hunt F–J» (شکار حروف F تا J؛ ادامهٔ A–E) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #2 Romy's Alphabet Adventure: Let's Explore the World of Letters چرخید (لینک صفحه نویسنده) و کارت چاپی و لینک گوشه والدین به چاپی جدید به‌روز شد. · commit 6ecfc2b"
-    },
-    {
-      "created_at": "2026-11-11T07:04:27-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-one-letter-a-week.html · index.html",
-      "detail": "مقاله والدین «One Letter, All Week» (یک حرف، تمام هفته؛ چرا آرام‌رفتن الفبا را ماندگار می‌کند) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #1 Romy's Alphabet: A Fun and Colorful ABC چرخید (لینک صفحه نویسنده) و کارت چاپی به Letter Hunt A–E به‌روز شد. · commit f09d6f7 · commit f09d6f7"
-    },
-    {
-      "created_at": "2026-11-10T07:05:15-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی + انتشار (Track 3)",
-      "target": "printables/ten-night-story-tracker-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان «Ten-Night Story Tracker» (ردیاب ده شب داستان‌های وقت خواب رومی؛ هر داستان یک ستاره) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #11 Romy's Bedtime Stories چرخید (لینک تأییدشده dp/B0HQ31NB71) و کارت چاپی به‌روز شد. · commit d997828"
-    },
-    {
-      "created_at": "2026-11-09T07:02:13-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-sort-by-one-thing.html · index.html",
-      "detail": "مقاله والدین «Sort by One Thing at a Time» (مرتب‌سازی با یک قانون؛ سبد لباس) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #10 Romy's Shape & Color Adventure چرخید (لینک صفحه نویسنده) و کارت چاپی به Shape & Colour Hunt به‌روز شد. · commit 7b59b07 · commit 7b59b07"
-    },
-    {
-      "created_at": "2026-11-08T07:02:10-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "چرخش اسپات‌لایت + انتشار (Track 3)",
-      "target": "index.html",
-      "detail": "یکشنبه: ساخت جدیدی انجام نشد؛ اسپات‌لایت فروشگاه به کتاب #9 Romy's Mandala Magic چرخید (لینک صفحه نویسنده؛ ASIN تأییدشده‌ای برای این عنوان نیست). · commit 1fb8573 · commit 1fb8573"
-    },
-    {
-      "created_at": "2026-11-07T07:03:44-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن بازی + انتشار (Track 3)",
-      "target": "index.html (#calm)",
-      "detail": "بازی جدید Series 8 «Romy's Calm Forest» (۵ مرحله؛ احساس را ببین و انتخاب کن چه چیزی کمک می‌کند) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #8 Romy and the Forest of Feelings چرخید (لینک تأییدشده dp/B0F999P3M7). · commit 63ce2c6 · commit 63ce2c6"
-    },
-    {
-      "created_at": "2026-11-06T07:05:42-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + انتشار (Track 3)",
-      "target": "for-parents-how-many.html · index.html",
-      "detail": "مقاله والدین «How Many? Why Your Child Counts It All Over Again» (اصل کاردینالیتی؛ آخرین عدد = جواب) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #7 Romy's Number Adventure چرخید (لینک صفحه نویسنده). · commit 41aaec3"
-    },
-    {
-      "created_at": "2026-11-05T09:07:04-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی + انتشار (Track 3)",
-      "target": "printables/count-trace-610-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان «Count & Trace 6–10» (دنبالهٔ Count & Point 1–5؛ لمس کن، جابه‌جا کن، بگو) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #6 Romy's Big Number Adventure چرخید (لینک تأییدشده dp/B0FC6F4JBJ). · commit b1ce8fe"
-    },
-    {
-      "created_at": "2026-11-04T09:01:41-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن مقاله + چاپی + انتشار (Track 3)",
-      "target": "for-parents-three-tries.html · printables/trace-write-uz-with-romy.pdf · index.html",
-      "detail": "مقاله والدین «Three Tries and Done» و چاپی رایگان «Trace & Write U–Z» (کامل‌شدن سری الفبا) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #5 Romy's Alphabet Writing Practice چرخید. · commit ad2c783"
-    },
-    {
-      "created_at": "2026-11-03T09:02:13-05:00",
-      "actor": "Muse — برنامه روزانه",
-      "action": "افزودن چاپی + انتشار (Track 3)",
-      "target": "printables/trace-write-pt-with-romy.pdf · index.html",
-      "detail": "چاپی رایگان «Trace & Write P–T — Everyday Words» (Park, Quilt, Rain, Sun, Table) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #4 Romy's Alphabet – Everyday Edition چرخید و فایل کاور آن (که از گیت حذف شده بود ولی زنده سرو می‌شد) به مخزن برگشت. · commit 8e3b926"
-    },
-    {
-      "action": "راه‌اندازی لاگ فعالیت",
-      "actor": "Muse",
-      "created_at": "2026-11-02T09:20:47-05:00",
-      "detail": "به دستور ژاله (۲ نوامبر ۲۰۲۶): از این به بعد همهٔ تغییرات سایت اینجا ثبت می‌شود تا معلوم باشد کی چه کاری کرده است.",
-      "target": "admin.html · activity-log.json"
-    },
-    {
-      "action": "ویرایش — رفع برش خوردن تصویر اصلی صفحهٔ خانه",
-      "actor": "Muse",
-      "created_at": "2026-11-02T09:19:27-05:00",
-      "detail": "قاب تصویر رومی مربع شد (width: min(100%,74svh) و حذف max-height) تا گوش‌ها و سرش دیگر زیر قاب بیضی بریده نشوند؛ خود فایل تصویر کامل بود و دست نخورد. commit 62f695d · ثبت در لاگ: ۲ نوامبر ۲۰۲۶",
-      "target": "index.html · .hero-art img"
-    },
-    {
-      "action": "افزودن مقاله و چاپی + انتشار (Track 3)",
-      "actor": "Muse — برنامه روزانه",
-      "created_at": "2026-11-02T09:03:32-05:00",
-      "detail": "مقالهٔ والدین «Start at the Top» و چاپی رایگان «Trace & Write K–O» به سایت اضافه و منتشر شد؛ اسپات‌لایت فروشگاه روی Wonder ماند. commit dc8a8ce · ثبت در لاگ: ۲ نوامبر ۲۰۲۶ (ثبت پسینی)",
-      "target": "for-parents-start-at-the-top.html · printables/trace-write-ko-with-romy.pdf"
-    },
-    {
-      "action": "افزودن کتاب جدید به سایت",
-      "actor": "Muse",
-      "created_at": "2026-11-01T13:36:38-05:00",
-      "detail": "کتاب Romy's Wonder Encyclopedia به صفحهٔ خانه (Book Spotlight) و ردیف اول فروشگاه اضافه شد؛ لینک آمازون dp/B0HQZJGBHM. commit e4b04e1 · ثبت در لاگ: ۲ نوامبر ۲۰۲۶ (ثبت پسینی)",
-      "target": "index.html · Book Spotlight + کارت فروشگاه"
-    }
-  ],
-  "version": 1
+ "about": "ZhioLearns site activity log — who did what, and when. Newest first. Shown in admin.html under «لاگ فعالیت / Activity Log». Agent-side changes are appended with tools/log_activity.py (see LOGGING.md).",
+ "entries": [
+  {
+   "created_at": "2026-12-12T07:02:10-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن بازی جدید + انتشار (Track 3)",
+   "target": "index.html · #shapes",
+   "detail": "بازی جدید سری ۱۳ «Romy's Shape Detectives» (پنج مرحله، دو سرنخ: شکل + رنگ) منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۱۰ Romy's Shape & Color Adventure چرخید. · commit 926fc43"
+  },
+  {
+   "created_at": "2026-12-11T07:02:25-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-wrong-colours.html",
+   "detail": "مقالهٔ والدین «Purple Grass Is Fine» و لینک چاپی رایگان «Calm Colouring» منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۹ Romy's Mandala Magic چرخید. commit a85b956 · commit a85b956"
+  },
+  {
+   "created_at": "2026-12-10T07:00:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی جدید + انتشار (Track 3)",
+   "target": "printables/feelings-weather-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان جدید «Romy's Feelings Weather & Calm Plan» (دو صفحه، آب‌وهوای احساسات) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۸ Romy and the Forest of Feelings چرخید (dp/B0F999P3M7)."
+  },
+  {
+   "created_at": "2026-12-09T07:00:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله والدین + انتشار (Track 3)",
+   "target": "for-parents-hand-over-counting.html · index.html",
+   "detail": "مقاله والدین جدید «You Count, I ll Point» اضافه و منتشر شد؛ چاپی Count & Point 1-5 لینک شد و اسپات‌لایت فروشگاه به کتاب #۷ Romy s Number Adventure چرخید. commit de7b9cb"
+  },
+  {
+   "created_at": "2026-12-08T07:00:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی جدید + انتشار (Track 3)",
+   "target": "printables/count-down-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان جدید «Romy's Count Down 10–1» (شمارش معکوس ۱۰ تا ۱، دو صفحه) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۶ Romy's Big Number Adventure چرخید (dp/B0FC6F4JBJ). commit a2d0c22"
+  },
+  {
+   "created_at": "2026-12-07T07:00:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-write-it-up-high.html · index.html",
+   "detail": "مقالهٔ والدین «Write It Up High: Why a Wall or a Window Makes Little Hands Stronger» (نوشتن روی سطح عمودی؛ مچ و بازو) و پیوند چاپی رایگان «Trace & Write U–Z» اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۵ Romy's Alphabet Writing Practice چرخید. commit d7bd0dd"
+  },
+  {
+   "created_at": "2026-12-06T07:00:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "تازه‌سازی اسپات‌لایت + انتشار (Track 3)",
+   "target": "index.html",
+   "detail": "اسپات‌لایت فروشگاه به کتاب #۴ Romy's Alphabet – Everyday Edition چرخید (قانون یکشنبه: ساخت جدید نیست)؛ سایت زنده بررسی شد. commit 620e74a"
+  },
+  {
+   "created_at": "2026-12-05T07:01:32-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن بازی + انتشار (Track 3)",
+   "target": "index.html",
+   "detail": "بازی جدید Series 12 «Romy's Letter Routes» (۵ مرحله: مسیر مداد رومی را دنبال کن و حرف را حدس بزن — T، L، O، C، I) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۳ Trace, Write & Say چرخید. همچنین ورودی گمشدهٔ counting در رجیستری سری‌ها اصلاح شد تا گیت مراحل آن کار کند. commit babf27d · commit babf27d"
+  },
+  {
+   "action": "افزودن مقاله و انتشار (Track 3)",
+   "actor": "Muse — برنامه روزانه",
+   "created_at": "2026-12-04T07:05:00-05:00",
+   "detail": "مقالهٔ والدین «Leave a Letter Where They'll Bump Into It» و پیوند چاپی رایگان «Letter Hunt F–J» به سایت اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب شمارهٔ ۲ Alphabet Adventure Explore رفت. commit e4253a2 · ثبت در لاگ: ۴ دسامبر ۲۰۲۶",
+   "target": "for-parents-bump-into-a-letter.html · index.html"
+  },
+  {
+   "action": "افزودن چاپی + انتشار (Track 3)",
+   "actor": "Muse — برنامه روزانه",
+   "created_at": "2026-12-03T07:05:00-05:00",
+   "detail": "چاپی رایگان «Romy's Letter Hunt K–O» به سایت اضافه و منتشر شد؛ اسپات‌لایت فروشگاه روی کتاب شماره ۱ Romy's Alphabet: A Fun and Colorful ABC رفت. commit 654dcea",
+   "target": "index.html · printables/letter-hunt-ko-with-romy.pdf"
+  },
+  {
+   "created_at": "2026-12-02T07:00:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-after-the-last-page.html · index.html",
+   "detail": "مقالهٔ والدین جدید «After the Last Page: Two Quiet Minutes of Talking in the Dark» (دو دقیقه گفت‌وگو در تاریکی بعد از آخرین صفحه — بازگوکردن داستان) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۱۱ Romy's Bedtime Stories چرخید و کارت چاپی به «Ten-Night Story Tracker» به‌روز شد. · commit 473a11e"
+  },
+  {
+   "created_at": "2026-12-01T07:00:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی + انتشار (Track 3)",
+   "target": "printables/big-little-shapes-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان جدید «Romy's Big & Little Shapes» (شکل‌های بزرگ و کوچک: رنگ‌آمیزی بزرگ‌ها قرمز و کوچک‌ها آبی + وصل‌کردن هر شکل به همزادش) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۱۰ Romy's Shape & Color Adventure چرخید و کارت چاپی و لینک گوشهٔ والدین به چاپی جدید به‌روز شد. · commit 03cb456"
+  },
+  {
+   "created_at": "2026-11-30T07:02:29-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار",
+   "target": "for-parents-colour-beside-them.html",
+   "detail": "مقالهٔ جدید والدین «Colour Your Own Page: Sit Beside Them and Say Almost Nothing» + اسپات‌لایت کتاب #۹ Romy's Mandala Magic و پرینتیبل Breathe & Colour — برنامهٔ روزانه ۲۰۲۶-۱۱-۳۰ · commit 186dd90"
+  },
+  {
+   "created_at": "2026-11-29T07:01:20-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "به‌روزرسانی اسپات‌لایت + انتشار (Track 3)",
+   "target": "index.html",
+   "detail": "یکشنبه: بدون ساخت جدید؛ سایت بررسی شد (۲۰۰) و اسپات‌لایت فروشگاه به کتاب #8 Romy and the Forest of Feelings چرخید (جلد خود کتاب + لینک تأییدشده dp/B0F999P3M7) · commit 985f642"
+  },
+  {
+   "created_at": "2026-11-28T07:00:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن بازی + انتشار (Track 3)",
+   "target": "index.html",
+   "detail": "بازی جدید Series 11 «Romy's Counting Steps» (۵ مرحله: لمس کن و بشمار — ۳ توت‌فرنگی، ۵ ستاره، ۴ سیب، ۶ گل، ۷ بلوبری) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #7 Romy's Number Adventure چرخید (لینک صفحهٔ نویسنده، بدون ASIN تأییدشده)."
+  },
+  {
+   "created_at": "2026-11-27T07:01:54-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله و انتشار (Track 3)",
+   "target": "for-parents-guess-then-count.html · index.html",
+   "detail": "مقالهٔ والدین «Guess First, Then Count» اضافه شد؛ اسپات‌لایت فروشگاه به کتاب #۶ Big Number Adventure چرخید و پرینتیبل Count & Circle 1–10 برجسته شد · commit c1adbd3"
+  },
+  {
+   "created_at": "2026-11-26T07:05:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی + انتشار (Track 3)",
+   "target": "printables/little-letters-fj-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان جدید «Romy's Little Letters f–j — Trace & Say» (ادامه‌ی a تا e؛ حروف کوچک f تا j با نقطه‌ی شروع طلایی و گفتن صدا هنگام ردگیری) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #5 Alphabet Writing Practice چرخید و کارت چاپی و لینک گوشه‌ی والدین به چاپی جدید به‌روز شد."
+  },
+  {
+   "created_at": "2026-11-25T07:00:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-kitchen-labels.html · index.html",
+   "detail": "مقالهٔ والدین «Touch It First, Then Find It in the Book» (اول در زندگی واقعی لمسش کن، بعد در کتاب پیدایش کن؛ پیاده‌روی برچسب‌های آشپزخانه) اضافه و منتشر شد؛ کارت چاپی به «Trace & Write P–T — Everyday Words» و اسپات‌لایت فروشگاه به کتاب #4 Romy's Alphabet – Everyday Edition چرخید."
+  },
+  {
+   "created_at": "2026-11-24T07:05:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی + انتشار (Track 3)",
+   "target": "printables/little-letters-ae-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان جدید «Romy's Little Letters a–e — Trace & Say» (حروف کوچک a تا e؛ ردگیری از نقطه طلایی و گفتن صدا هنگام حرکت مداد) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #3 Trace, Write & Say چرخید و کارت چاپی و لینک گوشه والدین به چاپی جدید به‌روز شد."
+  },
+  {
+   "created_at": "2026-11-23T07:02:44-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-teach-me-the-letter.html · index.html",
+   "detail": "مقالهٔ والدین «Teach Me the Letter» (بچه‌ها وقتی خودشان توضیح می‌دهند بهتر یاد می‌گیرند) اضافه و منتشر شد؛ کارت چاپی به «Letter Hunt F–J» و اسپات‌لایت فروشگاه به کتاب #2 Romy's Alphabet Adventure: Let's Explore the World of Letters چرخید. · commit af4d68f"
+  },
+  {
+   "action": "چرخش اسپات‌لایت کتاب (Track 3 — یکشنبه)",
+   "actor": "Muse — برنامه روزانه",
+   "created_at": "2026-11-22T07:00:00-05:00",
+   "detail": "اسپات‌لایت امروز به کتاب شمارهٔ ۱ چرخید: Romy's Alphabet: A Fun and Colorful ABC (شروع دوبارهٔ چرخهٔ ۱۱ کتاب)؛ هر دو کارت Book Spotlight به‌روز شد، لینک صفحهٔ نویسندهٔ آمازون (بدون ASIN تأییدشده برای این عنوان).",
+   "target": "index.html · Book Spotlight"
+  },
+  {
+   "created_at": "2026-11-21T07:00:16-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "ثبت لاگ",
+   "target": "activity-log.json",
+   "detail": "ثبت فعالیت بازی Bedtime Stars · commit 0521b1c · commit 0521b1c"
+  },
+  {
+   "created_at": "2026-11-21T07:00:15-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن بازی + انتشار (Track 3)",
+   "target": "index.html",
+   "detail": "بازی جدید Series 10 «Romy's Bedtime Stars» (۵ مرحله: انتخاب‌های آرام قبل از خواب) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #11 Romy's Bedtime Stories چرخید (لینک تأییدشده dp/B0HQ31NB71)."
+  },
+  {
+   "created_at": "2026-11-20T07:02:00-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-red-and-round.html · index.html",
+   "detail": "مقاله والدین «Red and Round: Why Two Little Words Are Better Than One» (دو کلمه با هم: رنگ + شکل؛ توصیف‌کردن به‌جای فقط نام‌بردن) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #10 Romy's Shape & Color Adventure چرخید (لینک صفحه نویسنده) و کارت چاپی به Shape & Colour Hunt و کارت گوشه والدین به مقاله جدید به‌روز شد. · commit f669f17"
+  },
+  {
+   "created_at": "2026-11-19T07:04:20-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی + انتشار (Track 3)",
+   "target": "printables/breathe-colour-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان جدید «Romy's Breathe & Colour Mandala» (یک شکل، یک نفس آرام؛ صفحه دوم برای نوبتی رنگ‌کردن و پاس‌دادن صفحه) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #9 Romy's Mandala Magic چرخید (لینک صفحه نویسنده) و کارت چاپی برجسته + لینک گوشه والدین به چاپی جدید به‌روز شد. · commit b75cb3d · commit b75cb3d"
+  },
+  {
+   "created_at": "2026-11-18T07:03:14-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-say-what-you-see.html · index.html",
+   "detail": "مقاله والدین «Say What You See: Name the Feeling Before You Fix It» (روایت‌کردن احساس به‌جای پرسیدن «چی شده؟»؛ اول نام ببر، بعد درستش کن) اضافه و منتشر شد؛ به چاپی رایگان «Romy's Feelings Check-In & Calm Breathing» لینک شد؛ اسپات‌لایت فروشگاه به کتاب #8 Romy and the Forest of Feelings چرخید (لینک تأییدشده dp/B0F999P3M7) و کارت چاپی برجسته به Feelings Check-In به‌روز شد. · commit 7731a72"
+  },
+  {
+   "created_at": "2026-11-17T07:05:34-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی + انتشار (Track 3)",
+   "target": "printables/count-circle-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان جدید «Romy's Count & Circle 1–10» (دو صفحه: شمارش و دایره‌کشیدن دور عدد درست، ۱ تا ۵ و ۶ تا ۱۰) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #7 Romy's Number Adventure چرخید (لینک صفحه نویسنده، بدون ASIN تأییدشده) و کارت چاپی برجسته به Count & Circle به‌روز شد. · commit 6a8eb9c"
+  },
+  {
+   "created_at": "2026-11-16T07:03:59-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-see-it-in-a-flash.html · index.html",
+   "detail": "مقاله والدین «See It in a Flash» (بازی پنج‌ثانیه‌ای دیدن گروه کوچک بدون شمردن؛ سابیتایزینگ) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #6 Romy's Big Number Adventure چرخید (لینک تأییدشده dp/B0FC6F4JBJ) و کارت چاپی به Count & Trace 6–10 به‌روز شد. · commit 5a325e9"
+  },
+  {
+   "created_at": "2026-11-15T07:01:46-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "چرخش اسپات‌لایت + انتشار (Track 3)",
+   "target": "index.html (#shop)",
+   "detail": "یکشنبه: بدون ساخت جدید؛ سایت بررسی و زنده تأیید شد، اسپات‌لایت فروشگاه به کتاب #5 Romy's Alphabet Writing Practice چرخید (لینک صفحه نویسنده). پک پینترست هفته آماده شد (۲ پین) — انتشار پین‌ها همچنان در انتظار لاگین یک‌باره پینترست ژاله است. · commit 3f16567"
+  },
+  {
+   "created_at": "2026-11-14T07:03:55-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن بازی + انتشار (Track 3)",
+   "target": "index.html (#everyday)",
+   "detail": "بازی جدید Series 9 «Romy's Everyday Words» (۵ مرحله؛ نام‌بردن واژه‌های روزمره apple/door/tree/sun/rain بر اساس سرنخ) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #4 Romy's Alphabet – Everyday Edition چرخید (لینک صفحه نویسنده). · commit ec8ecee"
+  },
+  {
+   "created_at": "2026-11-13T07:04:05-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-write-it-on-my-back.html · index.html",
+   "detail": "مقاله والدین «Write It on My Back» (بازی نوشتن روی کمر؛ آموزش شکل حروف بدون مداد) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #3 Romy's Alphabet Adventure: Trace, Write & Say چرخید (لینک صفحه نویسنده) و کارت چاپی به Trace & Write F–J به‌روز شد. · commit f61a446"
+  },
+  {
+   "created_at": "2026-11-12T07:03:24-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی جدید + انتشار (Track 3)",
+   "target": "printables/letter-hunt-fj-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان «Romy's Letter Hunt F–J» (شکار حروف F تا J؛ ادامهٔ A–E) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #2 Romy's Alphabet Adventure: Let's Explore the World of Letters چرخید (لینک صفحه نویسنده) و کارت چاپی و لینک گوشه والدین به چاپی جدید به‌روز شد. · commit 6ecfc2b"
+  },
+  {
+   "created_at": "2026-11-11T07:04:27-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-one-letter-a-week.html · index.html",
+   "detail": "مقاله والدین «One Letter, All Week» (یک حرف، تمام هفته؛ چرا آرام‌رفتن الفبا را ماندگار می‌کند) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #1 Romy's Alphabet: A Fun and Colorful ABC چرخید (لینک صفحه نویسنده) و کارت چاپی به Letter Hunt A–E به‌روز شد. · commit f09d6f7 · commit f09d6f7"
+  },
+  {
+   "created_at": "2026-11-10T07:05:15-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی + انتشار (Track 3)",
+   "target": "printables/ten-night-story-tracker-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان «Ten-Night Story Tracker» (ردیاب ده شب داستان‌های وقت خواب رومی؛ هر داستان یک ستاره) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #11 Romy's Bedtime Stories چرخید (لینک تأییدشده dp/B0HQ31NB71) و کارت چاپی به‌روز شد. · commit d997828"
+  },
+  {
+   "created_at": "2026-11-09T07:02:13-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-sort-by-one-thing.html · index.html",
+   "detail": "مقاله والدین «Sort by One Thing at a Time» (مرتب‌سازی با یک قانون؛ سبد لباس) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #10 Romy's Shape & Color Adventure چرخید (لینک صفحه نویسنده) و کارت چاپی به Shape & Colour Hunt به‌روز شد. · commit 7b59b07 · commit 7b59b07"
+  },
+  {
+   "created_at": "2026-11-08T07:02:10-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "چرخش اسپات‌لایت + انتشار (Track 3)",
+   "target": "index.html",
+   "detail": "یکشنبه: ساخت جدیدی انجام نشد؛ اسپات‌لایت فروشگاه به کتاب #9 Romy's Mandala Magic چرخید (لینک صفحه نویسنده؛ ASIN تأییدشده‌ای برای این عنوان نیست). · commit 1fb8573 · commit 1fb8573"
+  },
+  {
+   "created_at": "2026-11-07T07:03:44-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن بازی + انتشار (Track 3)",
+   "target": "index.html (#calm)",
+   "detail": "بازی جدید Series 8 «Romy's Calm Forest» (۵ مرحله؛ احساس را ببین و انتخاب کن چه چیزی کمک می‌کند) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #8 Romy and the Forest of Feelings چرخید (لینک تأییدشده dp/B0F999P3M7). · commit 63ce2c6 · commit 63ce2c6"
+  },
+  {
+   "created_at": "2026-11-06T07:05:42-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + انتشار (Track 3)",
+   "target": "for-parents-how-many.html · index.html",
+   "detail": "مقاله والدین «How Many? Why Your Child Counts It All Over Again» (اصل کاردینالیتی؛ آخرین عدد = جواب) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #7 Romy's Number Adventure چرخید (لینک صفحه نویسنده). · commit 41aaec3"
+  },
+  {
+   "created_at": "2026-11-05T09:07:04-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی + انتشار (Track 3)",
+   "target": "printables/count-trace-610-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان «Count & Trace 6–10» (دنبالهٔ Count & Point 1–5؛ لمس کن، جابه‌جا کن، بگو) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #6 Romy's Big Number Adventure چرخید (لینک تأییدشده dp/B0FC6F4JBJ). · commit b1ce8fe"
+  },
+  {
+   "created_at": "2026-11-04T09:01:41-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن مقاله + چاپی + انتشار (Track 3)",
+   "target": "for-parents-three-tries.html · printables/trace-write-uz-with-romy.pdf · index.html",
+   "detail": "مقاله والدین «Three Tries and Done» و چاپی رایگان «Trace & Write U–Z» (کامل‌شدن سری الفبا) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #5 Romy's Alphabet Writing Practice چرخید. · commit ad2c783"
+  },
+  {
+   "created_at": "2026-11-03T09:02:13-05:00",
+   "actor": "Muse — برنامه روزانه",
+   "action": "افزودن چاپی + انتشار (Track 3)",
+   "target": "printables/trace-write-pt-with-romy.pdf · index.html",
+   "detail": "چاپی رایگان «Trace & Write P–T — Everyday Words» (Park, Quilt, Rain, Sun, Table) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #4 Romy's Alphabet – Everyday Edition چرخید و فایل کاور آن (که از گیت حذف شده بود ولی زنده سرو می‌شد) به مخزن برگشت. · commit 8e3b926"
+  },
+  {
+   "action": "راه‌اندازی لاگ فعالیت",
+   "actor": "Muse",
+   "created_at": "2026-11-02T09:20:47-05:00",
+   "detail": "به دستور ژاله (۲ نوامبر ۲۰۲۶): از این به بعد همهٔ تغییرات سایت اینجا ثبت می‌شود تا معلوم باشد کی چه کاری کرده است.",
+   "target": "admin.html · activity-log.json"
+  },
+  {
+   "action": "ویرایش — رفع برش خوردن تصویر اصلی صفحهٔ خانه",
+   "actor": "Muse",
+   "created_at": "2026-11-02T09:19:27-05:00",
+   "detail": "قاب تصویر رومی مربع شد (width: min(100%,74svh) و حذف max-height) تا گوش‌ها و سرش دیگر زیر قاب بیضی بریده نشوند؛ خود فایل تصویر کامل بود و دست نخورد. commit 62f695d · ثبت در لاگ: ۲ نوامبر ۲۰۲۶",
+   "target": "index.html · .hero-art img"
+  },
+  {
+   "action": "افزودن مقاله و چاپی + انتشار (Track 3)",
+   "actor": "Muse — برنامه روزانه",
+   "created_at": "2026-11-02T09:03:32-05:00",
+   "detail": "مقالهٔ والدین «Start at the Top» و چاپی رایگان «Trace & Write K–O» به سایت اضافه و منتشر شد؛ اسپات‌لایت فروشگاه روی Wonder ماند. commit dc8a8ce · ثبت در لاگ: ۲ نوامبر ۲۰۲۶ (ثبت پسینی)",
+   "target": "for-parents-start-at-the-top.html · printables/trace-write-ko-with-romy.pdf"
+  },
+  {
+   "action": "افزودن کتاب جدید به سایت",
+   "actor": "Muse",
+   "created_at": "2026-11-01T13:36:38-05:00",
+   "detail": "کتاب Romy's Wonder Encyclopedia به صفحهٔ خانه (Book Spotlight) و ردیف اول فروشگاه اضافه شد؛ لینک آمازون dp/B0HQZJGBHM. commit e4b04e1 · ثبت در لاگ: ۲ نوامبر ۲۰۲۶ (ثبت پسینی)",
+   "target": "index.html · Book Spotlight + کارت فروشگاه"
+  }
+ ],
+ "version": 1
 }
