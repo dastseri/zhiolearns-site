@@ -2,6 +2,13 @@
   "about": "ZhioLearns site activity log — who did what, and when. Newest first. Shown in admin.html under «لاگ فعالیت / Activity Log». Agent-side changes are appended with tools/log_activity.py (see LOGGING.md).",
   "entries": [
     {
+      "created_at": "2026-12-31T08:51:31-05:00",
+      "actor": "Muse — zhio",
+      "action": "افزودن سری بازی جدید + انتشار",
+      "target": "index.html",
+      "detail": "سری ۱۴ بازی «Romy's Opposites» (۵ مرحلهٔ واژه‌های متضاد: big/small, hot/cold, up/down, fast/slow, day/night) با همان الگوی سری‌های موجود به سایت اضافه و منتشر شد؛ به دستور مستقیم ژاله در ۳۱ دسامبر ۲۰۲۶ — محتوای سایت مرتب به‌روز می‌شود و پارک فقط مربوط به شبکه‌های اجتماعی است."
+    },
+    {
       "created_at": "2026-12-18T07:02:30-05:00",
       "actor": "Muse — برنامه روزانه",
       "action": "افزودن مقاله + انتشار (Track 3)",
