@@ -2,6 +2,13 @@
   "about": "ZhioLearns site activity log — who did what, and when. Newest first. Shown in admin.html under «لاگ فعالیت / Activity Log». Agent-side changes are appended with tools/log_activity.py (see LOGGING.md).",
   "entries": [
     {
+      "created_at": "2027-01-02T07:01:44-05:00",
+      "actor": "Muse — برنامه روزانه",
+      "action": "افزودن سری بازی جدید + انتشار (Track 3)",
+      "target": "index.html · #kindness",
+      "detail": "سری ۱۵ بازی «Romy's Kind Words» (۵ مرحله: احساس را نام ببر، بعد قدم مهربانانه را انتخاب کن — هم‌خانواده با کتاب #۸ Romy and the Forest of Feelings) اضافه و منتشر شد؛ اسپات‌لایت فروشگاه به کتاب #۸ چرخید. · commit 58beceb · commit 58beceb"
+    },
+    {
       "created_at": "2027-01-01T07:01:29-05:00",
       "actor": "Muse — برنامه روزانه",
       "action": "افزودن مقاله + انتشار",
